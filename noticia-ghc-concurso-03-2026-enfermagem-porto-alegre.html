@@ -225,6 +225,61 @@ html{scroll-behavior:smooth}
 .rotulo{font-size:max(13px,.76rem);font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--verde-texto)}
 @media (min-width:1200px){.areas{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .area .quem{display:none}
+
+/* capa com fotos, caixas de cor e uma cor por área (02/12) */
+.pulso{height:22px}
+main{padding-block:1.2rem 3rem;gap:2.6rem}
+.foto{margin:0;position:relative;border-radius:12px;overflow:hidden}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.foto figcaption{position:absolute;right:.4rem;bottom:.4rem;background:rgba(11,37,69,.78);color:#fff;font-size:11px;padding:.05rem .45rem;border-radius:.3rem}
+.topo-capa{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:1.1rem;align-items:stretch}
+.topo-capa .manchete{padding:0;gap:.7rem}
+.topo-capa .manchete h2{font-size:clamp(1.55rem,2.2vw,2.9rem);color:var(--coral-texto)}
+.leia{font-weight:700;font-size:.9rem;color:var(--coral-texto);text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+.bolas{list-style:none;margin:0;padding:.9rem 0 0;border-top:1px solid var(--borda);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.9rem}
+.bolas li{display:flex;gap:.5rem;font:600 .9rem/1.35 var(--titulo)}
+.bolas li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--area);margin-top:.4rem;flex:none}
+.caixa{border-radius:18px;padding:1.2rem;display:flex;flex-direction:column;gap:.9rem;min-width:0}
+.caixa header h2{font-size:1.35rem;font-weight:800}
+.caixa header p{font-size:.85rem}
+.caixa .primeiro{border-radius:14px;padding:.7rem;display:flex;flex-direction:column;gap:.45rem}
+.caixa .primeiro h3{font-size:1.15rem;line-height:1.25}
+.caixa .primeiro>p:not(.chapeu){font-size:max(14px,.86rem)}
+.caixa .linha h3{font-size:1rem}
+.caixa .tudo{margin-top:auto}
+.caixa.ia{background:var(--marinho);color:#fff}
+.caixa.ia header h2,.caixa.ia .tudo{color:var(--menta)}
+.caixa.ia .primeiro{background:#8BF0D3;color:var(--marinho)}
+.caixa.ia .primeiro .chapeu,.caixa.ia .primeiro .chapeu time{color:var(--marinho)}
+.caixa.ia .linha .chapeu,.caixa.ia .linha .chapeu time{color:#A9E9D8}
+.caixa.ia .linha+.linha,.caixa.ia .primeiro+.linha{border-top:1px solid #24446C;padding-top:.9rem}
+.caixa.ia :focus-visible{outline-color:var(--menta)}
+.caixa.redes{background:#FFF0EB;margin:0}
+.caixa.redes header h2,.caixa.redes .tudo,.caixa.redes h3{color:var(--coral-texto)}
+.caixa.redes .primeiro{background:#fff}
+.caixa.redes .linha{border-top:1px solid #F5D3C9;padding-top:.9rem}
+.area{border-top:0;padding-top:0;gap:0}
+.area h2{border-bottom:3px solid var(--area);padding-bottom:.55rem;margin-bottom:.9rem;color:var(--area)}
+.area h2 a{display:flex;flex:1;justify-content:space-between;gap:.6rem}
+.area h2::before{display:none}
+.cartao{display:flex;flex-direction:column;gap:.4rem;padding-bottom:1rem;margin-bottom:1rem;border-bottom:1px solid var(--borda)}
+.cartao h3{font-size:1.14rem;line-height:1.26;color:var(--area)}
+.cartao .apoio{font-size:max(15px,.9rem);color:var(--corrido)}
+.ler{font-size:max(13px,.78rem);font-weight:700;color:var(--area)}
+.mais h2{font-size:1.2rem;border-bottom:3px solid var(--texto);padding-bottom:.5rem}
+.mais>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:0 1.4rem}
+.proposito{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;background:var(--tom-menta);border-radius:16px;padding:1.6rem}
+.proposito>div:first-child{flex:1 1 20rem}
+.proposito h2{font-size:1.25rem;margin-bottom:.4rem}
+.acoes{display:flex;flex-wrap:wrap;gap:.7rem}
+.botao.cheio{background:var(--marinho);color:#fff;border-color:var(--marinho)}
+.foto.grande figcaption{font-size:12px}
+.materia>article>.foto{column-span:all}
+@media (min-width:1600px){.materia>article>.foto img{aspect-ratio:21/8}}
+@media (max-width:1150px){.topo-capa{grid-template-columns:repeat(2,minmax(0,1fr))}.topo-capa .manchete{grid-column:1/-1}}
+@media (max-width:720px){.topo-capa{grid-template-columns:minmax(0,1fr)}}
+.foto.grande img{aspect-ratio:21/9}
+@media (max-width:720px){.foto.grande img{aspect-ratio:16/9}}
 </style>
 </head>
 <body>
@@ -250,7 +305,7 @@ html{scroll-behavior:smooth}
 </header>
 <svg class="pulso" viewBox="0 0 1200 34" preserveAspectRatio="none" fill="none" aria-hidden="true"><polyline points="0,22 860,22 876,28 894,4 914,32 928,17 940,22 1200,22" stroke="#14D9A5" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
 <main>
-<div class="materia com-lado lado"><article><p class="chapeu">Vagas e plantões<span class="quem"> · Enfermagem</span> · <time datetime="2026-11-09">09/11</time></p><h1 class="pagina-titulo">GHC: inscrição para a enfermagem fecha dia 4</h1><p class="gancho">Prazo acaba às 17h; concurso em Porto Alegre é para cadastro de reserva</p><div class="quadros"><section class="mudou"><h2>O que mudou</h2><p>Concurso nº 03/2026 aberto para cadastro de reserva.</p></section><section class="pe"><h2>Em que pé está</h2><p>Inscrições de 5 de novembro até as 17h de 4 de dezembro de 2026.</p></section><section class="passo"><h2>Próximo passo</h2><p>Inscrever-se em fundatec.org.br até as 17h de 4/12 e pagar o boleto até 7/12.</p></section></div><p>O Grupo Hospitalar Conceição, de Porto Alegre, recebe inscrições para o concurso público nº 03/2026 até as 17h de 4 de dezembro. O processo é organizado pela Fundatec e as inscrições são feitas pela internet, no site da banca. O boleto pode ser pago até 7 de dezembro.</p><p>Na enfermagem, o edital lista enfermeiro generalista e intensivista (adulto, neonatal e pediátrico), além de enfermeiro e técnico de enfermagem para centro cirúrgico, sala de recuperação e/ou central de material e esterilização. A carga é de 180 horas mensais, com salário básico de R$ 10.661,40 para enfermeiros e R$ 5.263,20 para o técnico.</p><p>O concurso forma cadastro de reserva: a aprovação não garante convocação imediata. A admissão é pela CLT, em Porto Alegre. A seleção inclui prova teórico-objetiva e prova de títulos. Requisitos de cada cargo e eventuais retificações devem ser conferidos no edital.</p><p class="fonte">Fonte: <a href="https://www.ghc.com.br/noticia.aberta.asp?idRegistro=41823" rel="noopener" target="_blank"><u>Grupo Hospitalar Conceição</u></a>, 09/11/2026.<br>Texto feito com ajuda de inteligência artificial.</p></article><aside><div class="relogio" data-prazo><span class="conta perto" data-ate="2026-12-04"><b>2</b>dias</span><strong>GHC (Porto Alegre): fim das inscrições para a enfermagem</strong><p>4/12, até 17h</p></div><section><h2 class="titulo-secao">Mais em Vagas e plantões</h2><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Medicina</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-rj-upas-estaduais-liminar-greve-medicos-pj.html">Rio: corte no plantão de UPA segue sem acordo</a></h3></article><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Farmácia</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-bocaiuva-hospital-gil-alves-farmaceutico-hospitalar.html">Hospital em MG abre 6 vagas para farmacêutico</a></h3></article><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Medicina</span> · <time datetime="2026-11-30">30/11</time></p><h3><a href="noticia-sergipe-coopanest-encerra-contrato-maternidade-lagarto.html">Cooperativa de anestesia deixa contrato com maternidade em Lagarto</a></h3></article></section></aside></div><script>(function(){var h=new Date(),a=Date.UTC(h.getFullYear(),h.getMonth(),h.getDate());
+<div class="materia com-lado lado"><article><p class="chapeu">Vagas e plantões<span class="quem"> · Enfermagem</span> · <time datetime="2026-11-09">09/11</time></p><h1 class="pagina-titulo">GHC: inscrição para a enfermagem fecha dia 4</h1><p class="gancho">Prazo acaba às 17h; concurso em Porto Alegre é para cadastro de reserva</p><figure class="foto grande"><img src="fotos/enfermagem.jpg" alt="" width="1100" height="619"><figcaption>Foto: Pexels (imagem ilustrativa)</figcaption></figure><div class="quadros"><section class="mudou"><h2>O que mudou</h2><p>Concurso nº 03/2026 aberto para cadastro de reserva.</p></section><section class="pe"><h2>Em que pé está</h2><p>Inscrições de 5 de novembro até as 17h de 4 de dezembro de 2026.</p></section><section class="passo"><h2>Próximo passo</h2><p>Inscrever-se em fundatec.org.br até as 17h de 4/12 e pagar o boleto até 7/12.</p></section></div><p>O Grupo Hospitalar Conceição, de Porto Alegre, recebe inscrições para o concurso público nº 03/2026 até as 17h de 4 de dezembro. O processo é organizado pela Fundatec e as inscrições são feitas pela internet, no site da banca. O boleto pode ser pago até 7 de dezembro.</p><p>Na enfermagem, o edital lista enfermeiro generalista e intensivista (adulto, neonatal e pediátrico), além de enfermeiro e técnico de enfermagem para centro cirúrgico, sala de recuperação e/ou central de material e esterilização. A carga é de 180 horas mensais, com salário básico de R$ 10.661,40 para enfermeiros e R$ 5.263,20 para o técnico.</p><p>O concurso forma cadastro de reserva: a aprovação não garante convocação imediata. A admissão é pela CLT, em Porto Alegre. A seleção inclui prova teórico-objetiva e prova de títulos. Requisitos de cada cargo e eventuais retificações devem ser conferidos no edital.</p><p class="fonte">Fonte: <a href="https://www.ghc.com.br/noticia.aberta.asp?idRegistro=41823" rel="noopener" target="_blank"><u>Grupo Hospitalar Conceição</u></a>, 09/11/2026.<br>Texto feito com ajuda de inteligência artificial.</p></article><aside><div class="relogio" data-prazo><span class="conta perto" data-ate="2026-12-04"><b>2</b>dias</span><strong>GHC (Porto Alegre): fim das inscrições para a enfermagem</strong><p>4/12, até 17h</p></div><section><h2 class="titulo-secao">Mais em Vagas e plantões</h2><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Medicina</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-rj-upas-estaduais-liminar-greve-medicos-pj.html">Rio: corte no plantão de UPA segue sem acordo</a></h3></article><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Farmácia</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-bocaiuva-hospital-gil-alves-farmaceutico-hospitalar.html">Hospital em MG abre 6 vagas para farmacêutico</a></h3></article><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Medicina</span> · <time datetime="2026-11-30">30/11</time></p><h3><a href="noticia-sergipe-coopanest-encerra-contrato-maternidade-lagarto.html">Cooperativa de anestesia deixa contrato com maternidade em Lagarto</a></h3></article></section></aside></div><script>(function(){var h=new Date(),a=Date.UTC(h.getFullYear(),h.getMonth(),h.getDate());
 document.querySelectorAll('[data-ate]').forEach(function(s){var p=s.getAttribute('data-ate').split('-'),d=Math.round((Date.UTC(p[0],p[1]-1,p[2])-a)/864e5),c=s.closest('[data-prazo]');
 if(d<0){c.hidden=true;return}s.classList.toggle('perto',d<=7);s.innerHTML=d===0?'<b>hoje</b>':'<b>'+d+'</b>'+(d===1?'dia':'dias')});
 var v=document.querySelector('.vence');if(v&&!v.querySelector('[data-prazo]:not([hidden])'))v.hidden=true})()</script>

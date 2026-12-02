@@ -225,6 +225,61 @@ html{scroll-behavior:smooth}
 .rotulo{font-size:max(13px,.76rem);font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--verde-texto)}
 @media (min-width:1200px){.areas{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .area .quem{display:none}
+
+/* capa com fotos, caixas de cor e uma cor por área (02/12) */
+.pulso{height:22px}
+main{padding-block:1.2rem 3rem;gap:2.6rem}
+.foto{margin:0;position:relative;border-radius:12px;overflow:hidden}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.foto figcaption{position:absolute;right:.4rem;bottom:.4rem;background:rgba(11,37,69,.78);color:#fff;font-size:11px;padding:.05rem .45rem;border-radius:.3rem}
+.topo-capa{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:1.1rem;align-items:stretch}
+.topo-capa .manchete{padding:0;gap:.7rem}
+.topo-capa .manchete h2{font-size:clamp(1.55rem,2.2vw,2.9rem);color:var(--coral-texto)}
+.leia{font-weight:700;font-size:.9rem;color:var(--coral-texto);text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+.bolas{list-style:none;margin:0;padding:.9rem 0 0;border-top:1px solid var(--borda);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.9rem}
+.bolas li{display:flex;gap:.5rem;font:600 .9rem/1.35 var(--titulo)}
+.bolas li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--area);margin-top:.4rem;flex:none}
+.caixa{border-radius:18px;padding:1.2rem;display:flex;flex-direction:column;gap:.9rem;min-width:0}
+.caixa header h2{font-size:1.35rem;font-weight:800}
+.caixa header p{font-size:.85rem}
+.caixa .primeiro{border-radius:14px;padding:.7rem;display:flex;flex-direction:column;gap:.45rem}
+.caixa .primeiro h3{font-size:1.15rem;line-height:1.25}
+.caixa .primeiro>p:not(.chapeu){font-size:max(14px,.86rem)}
+.caixa .linha h3{font-size:1rem}
+.caixa .tudo{margin-top:auto}
+.caixa.ia{background:var(--marinho);color:#fff}
+.caixa.ia header h2,.caixa.ia .tudo{color:var(--menta)}
+.caixa.ia .primeiro{background:#8BF0D3;color:var(--marinho)}
+.caixa.ia .primeiro .chapeu,.caixa.ia .primeiro .chapeu time{color:var(--marinho)}
+.caixa.ia .linha .chapeu,.caixa.ia .linha .chapeu time{color:#A9E9D8}
+.caixa.ia .linha+.linha,.caixa.ia .primeiro+.linha{border-top:1px solid #24446C;padding-top:.9rem}
+.caixa.ia :focus-visible{outline-color:var(--menta)}
+.caixa.redes{background:#FFF0EB;margin:0}
+.caixa.redes header h2,.caixa.redes .tudo,.caixa.redes h3{color:var(--coral-texto)}
+.caixa.redes .primeiro{background:#fff}
+.caixa.redes .linha{border-top:1px solid #F5D3C9;padding-top:.9rem}
+.area{border-top:0;padding-top:0;gap:0}
+.area h2{border-bottom:3px solid var(--area);padding-bottom:.55rem;margin-bottom:.9rem;color:var(--area)}
+.area h2 a{display:flex;flex:1;justify-content:space-between;gap:.6rem}
+.area h2::before{display:none}
+.cartao{display:flex;flex-direction:column;gap:.4rem;padding-bottom:1rem;margin-bottom:1rem;border-bottom:1px solid var(--borda)}
+.cartao h3{font-size:1.14rem;line-height:1.26;color:var(--area)}
+.cartao .apoio{font-size:max(15px,.9rem);color:var(--corrido)}
+.ler{font-size:max(13px,.78rem);font-weight:700;color:var(--area)}
+.mais h2{font-size:1.2rem;border-bottom:3px solid var(--texto);padding-bottom:.5rem}
+.mais>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:0 1.4rem}
+.proposito{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;background:var(--tom-menta);border-radius:16px;padding:1.6rem}
+.proposito>div:first-child{flex:1 1 20rem}
+.proposito h2{font-size:1.25rem;margin-bottom:.4rem}
+.acoes{display:flex;flex-wrap:wrap;gap:.7rem}
+.botao.cheio{background:var(--marinho);color:#fff;border-color:var(--marinho)}
+.foto.grande figcaption{font-size:12px}
+.materia>article>.foto{column-span:all}
+@media (min-width:1600px){.materia>article>.foto img{aspect-ratio:21/8}}
+@media (max-width:1150px){.topo-capa{grid-template-columns:repeat(2,minmax(0,1fr))}.topo-capa .manchete{grid-column:1/-1}}
+@media (max-width:720px){.topo-capa{grid-template-columns:minmax(0,1fr)}}
+.foto.grande img{aspect-ratio:21/9}
+@media (max-width:720px){.foto.grande img{aspect-ratio:16/9}}
 </style>
 </head>
 <body>
