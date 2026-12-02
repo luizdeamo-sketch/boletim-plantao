@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'sha256-xoED3CZKaOSUMYhOLhyq3G4JWpOyetjXBGd+g6EDrOI='; base-uri 'none'; form-action 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex">
+<title>Projeto no Senado: usar IA não tira responsabilidade do profissional · Boletim Plantão</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;600;700&display=swap">
+<style>/* Versão clara, a única (Luiz, 02/12): fundo branco, tons suaves, marinho no texto e no logo, menta e coral só como detalhe. Sem largura máxima. */
+:root{
+  color-scheme:light;
+  --marinho:#0B2545; --menta:#14D9A5; --coral:#FF6B4A;
+  --pagina:#FFFFFF; --cartao:#F7F9FC; --tom-menta:#F4FBF9; --linha-menta:#DDEFEA; --tom-coral:#FFF7F4; --texto:#0B2545; --corrido:#22344F; --suave:#53637A; --borda:#E3E8EF; --borda-forte:#C9D3E0;
+  --regra:#E3E8EF; --verde-texto:#0B7F62; --coral-texto:#B4361C; --aviso:#FFF7F4; --sobre-aviso:#7A2410;
+  --titulo:'Montserrat','Segoe UI',Arial,sans-serif; --corpo:'Inter','Segoe UI',Arial,sans-serif;
+  --lado:max(16px,env(safe-area-inset-left,0px),3.6vw); --lado-d:max(16px,env(safe-area-inset-right,0px),3.6vw);
+}
+*{box-sizing:border-box}
+html{font-size:clamp(16px,0.35vw + 14px,21px)}
+body{margin:0;background:var(--pagina);color:var(--texto);font:400 1rem/1.55 var(--corpo)}
+h1,h2,h3{font-family:var(--titulo);line-height:1.14;margin:0;text-wrap:balance;letter-spacing:-.015em;overflow-wrap:break-word}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+h1 a:hover,h2 a:hover,h3 a:hover,.chamadas a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--texto);outline-offset:2px}
+img,svg{max-width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lado{padding-left:var(--lado);padding-right:var(--lado-d)}
+.aviso{background:var(--aviso);color:var(--sobre-aviso);font-size:.82rem;font-weight:600;padding-block:.45rem}
+
+/* topo */
+.cabeca{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.6rem;padding-block:1.1rem}
+.logo{display:flex;align-items:center;gap:.7rem;margin-right:auto}
+.logo svg{width:3rem;height:3rem;flex:none}
+.logo span{display:block;font:800 1.5rem/.95 var(--titulo);letter-spacing:-.04em}
+.logo span b{display:block;color:var(--verde-texto);font-weight:600}
+.data{color:var(--suave);font-size:.85rem}
+.busca{display:flex;flex:0 1 22rem;min-width:0;border:1px solid var(--borda-forte);border-radius:2rem;overflow:hidden}
+.busca input{flex:1;min-width:0;border:0;background:transparent;color:var(--texto);font:inherit;padding:.65rem 1.1rem}
+.busca button{border:0;background:var(--marinho);color:#fff;font:700 .85rem var(--corpo);padding:0 1.2rem;cursor:pointer}
+.busca:focus-within{outline:3px solid var(--texto);outline-offset:2px}
+.insta{font-size:.85rem;font-weight:600}
+.canal{display:inline-flex;align-items:center;background:var(--menta);color:var(--marinho);font-weight:700;font-size:.85rem;border-radius:2rem;padding:.6rem 1.1rem;min-height:44px}
+.menu{display:flex;flex-wrap:wrap;gap:0 1.05rem;margin:0 var(--lado-d) 0 var(--lado);border-top:3px solid var(--regra);border-bottom:1px solid var(--borda)}
+.menu a{flex:none;font:700 max(14px,.78rem) var(--titulo);min-height:44px;padding:.85rem 0;border-bottom:3px solid transparent}
+.menu a:hover,.menu a[aria-current]{border-color:var(--menta);color:var(--verde-texto)}
+.menu .fim{margin-left:auto;color:var(--suave)}
+
+main{display:flex;flex-direction:column;gap:3rem;padding-block:1.8rem 3rem}
+.chapeu{font-size:max(13px,.74rem);font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--verde-texto)}
+.chapeu time{color:var(--suave);font-weight:600}
+.selo{display:inline-block;border:1px dashed var(--coral);color:var(--coral-texto);border-radius:.3rem;font-size:max(12px,.68rem);font-weight:700;padding:0 .35rem;margin-left:.4rem;text-transform:uppercase}
+
+/* o que vence */
+.vence h2{font-size:1.05rem;margin-bottom:.8rem}
+.prazos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.75rem}
+.prazo{background:var(--cartao);border:1px solid var(--borda-forte);border-radius:18px;padding:1.4rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.prazo:nth-child(1){background:var(--marinho);border-color:var(--marinho);color:#fff}
+.prazo:nth-child(2){background:var(--menta);border-color:var(--menta);color:var(--marinho)}
+.prazo .conta{font:800 clamp(1.2rem,1.4vw,1.8rem)/1 var(--titulo)}
+.prazo .conta b{font-size:clamp(3rem,4.6vw,5.4rem);font-weight:800;letter-spacing:-.03em;margin-right:.35rem}
+.prazo:nth-child(1) .conta b{color:var(--menta)}
+.prazo strong{font:700 1rem/1.35 var(--titulo)}
+.prazo small{font-size:max(14px,.85rem);opacity:.85;margin-top:auto}
+a.prazo:hover strong{text-decoration:underline;text-underline-offset:3px}
+
+/* manchete e dinheiro */
+.abre{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:3rem;align-items:start}
+.manchete{display:flex;flex-direction:column;gap:.9rem;min-width:0}
+.manchete h2{font-size:clamp(2rem,4.2vw,4.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.06}
+.manchete .gancho{font-size:1.18rem;color:var(--corrido)}
+.chamadas{list-style:none;margin:1rem 0 0;padding:1.4rem 0 0;border-top:1px solid var(--borda);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1.4rem}
+.chamadas li{font:700 1.05rem/1.35 var(--titulo)}
+.chamadas .chapeu{display:block;font-family:var(--corpo);margin-bottom:.3rem}
+.dinheiro{border-top:6px solid var(--menta);padding-top:1.1rem;display:flex;flex-direction:column;gap:1rem;min-width:0}
+.dinheiro h2{font-size:1.35rem;font-weight:800}
+.cifras{display:flex;flex-wrap:wrap;gap:1.6rem}
+.cifras b{display:block;font:800 2.8rem/1 var(--titulo)}
+.cifras span{font-size:max(13px,.8rem);color:var(--suave)}
+.linha{display:flex;flex-direction:column;gap:.3rem;min-width:0}
+.linha+.linha{border-top:1px solid var(--borda);padding-top:.9rem}
+.linha h3{font-size:1.05rem;line-height:1.35}
+.linha p:not(.chapeu){font-size:max(15px,.9rem);color:var(--suave)}
+.tudo{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.85rem;color:var(--verde-texto);align-self:flex-start}
+
+/* três colunas */
+.colunas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:2rem;align-items:stretch}
+.coluna{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.coluna h2{font-size:1.45rem;font-weight:800}
+.coluna.ia{background:var(--marinho);color:#fff;border-radius:18px;padding:1.6rem}
+.coluna.ia h2,.coluna.ia .tudo{color:var(--menta)}
+.coluna.ia .chapeu,.coluna.ia .chapeu time,.coluna.ia .linha p:not(.chapeu){color:#B9C9DC}
+.coluna.ia .linha+.linha{border-color:#24446C}
+.coluna.ia :focus-visible{outline-color:var(--menta)}
+
+/* visuais: só algumas matérias têm */
+.visual{background:var(--marinho);color:#fff;border-radius:14px;padding:1.2rem;display:flex;flex-direction:column;gap:.6rem}
+.visual figcaption{font-size:max(13px,.76rem);color:#B9C9DC}
+.v-num strong{font:800 clamp(2.2rem,3.4vw,4rem)/1 var(--titulo);color:var(--menta)}
+.v-tab div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid #24446C;padding:.4rem 0;font-variant-numeric:tabular-nums}
+.v-tab strong{color:var(--menta);text-align:right;min-width:6.5rem}
+
+.titulo-secao{font-size:1.2rem;font-weight:800;border-bottom:3px solid var(--regra);padding-bottom:.55rem}
+.item{display:flex;flex-direction:column;gap:.35rem;padding:1rem 0;border-bottom:1px solid var(--borda);min-width:0}
+.item h3{font-size:1.08rem;line-height:1.3}
+.item p:not(.chapeu){font-size:max(15px,.9rem);color:var(--suave)}
+.meses{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}
+.meses h2{font-size:1.05rem;margin-right:.6rem}
+.meses a{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--borda-forte);border-radius:2rem;padding:.45rem 1rem;font-weight:600;font-size:.85rem}
+.meses a span{color:var(--verde-texto);margin-left:.35rem}
+.meses a[aria-current]{background:var(--cartao);border-color:var(--texto)}
+
+/* páginas internas */
+.pagina-titulo{font-size:clamp(1.85rem,3.6vw,4rem);font-weight:800;letter-spacing:-.03em;line-height:1.08}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:0 1.8rem}
+.materia{display:grid;grid-template-columns:minmax(0,1fr);gap:2.6rem;align-items:start}
+.materia.com-lado{grid-template-columns:minmax(0,1fr) minmax(0,2.4fr)}
+.materia.com-lado>aside{order:-1;display:flex;flex-direction:column;gap:1.8rem;min-width:0}
+.materia>article{display:flex;flex-direction:column;gap:1.1rem;min-width:0}
+.materia article>p{font-size:1.1rem;line-height:1.7;color:var(--corrido)}
+.materia article>.chapeu{font-size:max(13px,.76rem);color:var(--verde-texto)}
+.materia article>.gancho{font-size:1.28rem;line-height:1.5}
+.materia article>.fonte{border-top:2px solid var(--regra);padding-top:.9rem;font-size:.88rem;line-height:1.6;color:var(--suave)}
+.relogio{background:var(--marinho);color:#fff;border-radius:18px;padding:1.6rem;display:flex;flex-direction:column;gap:.6rem}
+.relogio .conta{font:800 1.3rem/1.2 var(--titulo)}
+.relogio .conta b{display:block;font-size:clamp(3.6rem,6vw,7rem);line-height:1;color:var(--menta)}
+.relogio p{font-size:.95rem;color:#B9C9DC}
+.relogio .visual{padding:.6rem 0 0;border-radius:0;border-top:1px solid #24446C}
+.botao{display:inline-flex;align-items:center;min-height:44px;background:var(--texto);color:var(--pagina);border:0;font:700 .85rem var(--corpo);border-radius:14px;padding:.65rem 1.3rem;cursor:pointer}
+.email{user-select:all;font-weight:700}
+
+footer{border-top:3px solid var(--regra);margin:0 var(--lado-d) 0 var(--lado);padding-block:1.6rem 2rem;font-size:.85rem;color:var(--suave);display:flex;flex-direction:column;gap:.6rem}
+footer strong{color:var(--texto);font-family:var(--titulo)}
+footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-weight:600}
+
+@media (min-width:1600px){.materia>article{display:block;columns:2;column-gap:3.5rem}.materia>article>*{margin-bottom:1.1rem}.materia>article>h1,.materia>article>.gancho,.materia>article>.chapeu{column-span:all}}
+@media (max-width:1000px){.abre{grid-template-columns:minmax(0,1fr)}.materia.com-lado{grid-template-columns:minmax(0,1fr)}.materia.com-lado>aside{order:0}}
+@media (max-width:720px){
+  .data{order:3;flex-basis:100%}
+  .busca{flex:1 1 14rem}
+  .menu{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0;padding:0 var(--lado);-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  .menu .fim{margin-left:0}
+  .menu a:last-child{margin-right:3rem}
+  .prazos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .prazo{padding:.9rem;gap:.35rem}
+  .prazo .conta{font-size:1rem}
+  .prazo .conta b{font-size:2.6rem}
+  .prazo strong{font-size:max(13px,.82rem)}
+  .prazo small{font-size:13px}
+}
+@media (min-width:1001px){.colunas{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1200px){.menu{flex-wrap:nowrap;justify-content:space-between;gap:0 .7rem}.menu a{font-size:max(13px,.7rem)}.menu .fim{margin-left:0}}
+
+/* versão clara */
+.logo span{font-size:1.35rem}
+.menu{border-top:0;border-bottom:0}
+.menu a{font-weight:600}
+.pulso{display:block;width:100%;height:34px}
+.busca{border-color:var(--borda)}
+.busca button{background:transparent;color:var(--suave)}
+.vence h2{font-size:.95rem;color:var(--suave)}
+.prazo,.prazo:nth-child(1),.prazo:nth-child(2){background:var(--cartao);border:0;color:var(--texto);border-radius:14px;padding:1.15rem}
+.prazo .conta{font-size:.95rem;display:flex;align-items:baseline;gap:.4rem}
+.prazo .conta::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--menta);align-self:center}
+.prazo .conta.perto::before{background:var(--coral)}
+.prazo .conta b,.prazo:nth-child(1) .conta b{font-size:2rem;font-weight:700;margin:0;color:var(--texto);letter-spacing:-.02em}
+.prazo strong{font:600 .98rem/1.4 var(--titulo)}
+.prazo small{color:var(--suave);opacity:1}
+.manchete h2{font-size:clamp(1.9rem,3.4vw,3.8rem);font-weight:700}
+.chamadas li,.linha h3,.item h3{font-weight:600}
+.dinheiro{border-top:0;padding-top:0}
+.dinheiro h2{display:flex;align-items:center;gap:.6rem;font-size:1.2rem;font-weight:700}
+.dinheiro h2::before{content:"";width:28px;height:3px;background:var(--menta);flex:none}
+.cifras b{font-size:1.9rem;font-weight:700}
+.coluna h2{font-size:1.2rem;font-weight:700}
+.coluna{padding:1.6rem .4rem}
+.coluna.ia{background:var(--tom-menta);color:var(--texto);border-radius:16px;padding:1.6rem}
+.coluna.ia h2{color:var(--texto)}
+.coluna.ia .tudo{color:var(--verde-texto)}
+.coluna.ia .chapeu{color:var(--verde-texto)}
+.coluna.ia .chapeu time,.coluna.ia .linha p:not(.chapeu){color:var(--suave)}
+.coluna.ia .linha+.linha{border-color:var(--linha-menta)}
+.coluna.ia :focus-visible{outline-color:var(--texto)}
+.visual{background:var(--cartao);color:var(--texto)}
+.visual figcaption{color:var(--suave)}
+.v-num strong{color:var(--verde-texto);font-weight:700}
+.v-tab div{border-color:var(--borda)}
+.v-tab strong{color:var(--verde-texto)}
+.pagina-titulo{font-size:clamp(1.85rem,3.4vw,3.6rem);font-weight:700}
+.titulo-secao{border-bottom-width:1px;font-size:1rem}
+.quadros{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12.5rem),1fr));gap:.9rem}
+.quadros section{border-radius:14px;padding:1.3rem;background:var(--cartao);min-width:0}
+.quadros h2{font-size:.9rem;color:var(--suave);margin-bottom:.5rem}
+.quadros p{line-height:1.55}
+.quadros .pe{background:var(--tom-coral)} .quadros .pe h2{color:var(--coral-texto)}
+.quadros .passo{background:var(--tom-menta)} .quadros .passo h2{color:var(--verde-texto)}
+.botao{background:var(--cartao);color:var(--texto);border:1px solid var(--borda-forte)}
+.materia article>.fonte,footer{border-top-width:1px}
+.materia>article>.quadros{column-span:all}
+.relogio{background:var(--cartao);color:var(--texto);border-radius:14px}
+.relogio .conta{display:block}
+.relogio .conta b{color:var(--texto);font-size:clamp(2.4rem,3.4vw,4rem);font-weight:700}
+.relogio p{color:var(--suave)}
+.relogio .visual{padding:.8rem 0 0;border-top:1px solid var(--borda)}
+</style>
+</head>
+<body>
+
+<header>
+<div class="cabeca lado">
+<a class="logo" href="index.html" aria-label="Boletim Plantão, ir para a capa"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+  <rect width="100" height="100" rx="24" fill="#0B2545"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="0,52 20,52 25,60 36,22 46,78 53,44 57,50 70,50" stroke="#14D9A5" stroke-width="5.5"/>
+    <path d="M82.4 40.0 A13 13 0 0 1 82.4 60.0" stroke="#FF6B4A" stroke-width="5.5"/>
+    <path d="M87.5 33.9 A21 21 0 0 1 87.5 66.1" stroke="#FF6B4A" stroke-width="5.5"/>
+  </g>
+  <circle cx="73" cy="50" r="6.5" fill="#14D9A5"/>
+</svg>
+<span>boletim<b>plantão</b></span></a>
+<p class="data">Quarta-feira, 2 de dezembro de 2026</p>
+<form class="busca" id="busca" role="search"><label class="sr" for="q">Buscar notícias</label><input id="q" type="search" placeholder="Buscar notícias"><button>Buscar</button></form>
+<a class="insta" href="https://www.instagram.com/boletimplantao/">Instagram</a>
+
+</div>
+<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regulacao-e-direitos.html">Regulação e direitos</a><a href="secao-anestesiologia.html">Anestesiologia</a><a href="secao-carreira-e-dinheiro.html">Carreira e dinheiro</a><a href="secao-mercado-de-plantoes.html">Mercado de plantões</a><a href="secao-rotina-do-plantonista.html">Rotina do plantonista</a><a href="secao-ia-no-plantao.html" aria-current="page">IA no plantão</a><a class="fim" href="proposito.html">Nosso propósito</a></nav>
+</header>
+<svg class="pulso" viewBox="0 0 1200 34" preserveAspectRatio="none" fill="none" aria-hidden="true"><polyline points="0,22 860,22 876,28 894,4 914,32 928,17 940,22 1200,22" stroke="#14D9A5" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+<main>
+<div class="materia com-lado lado"><article><p class="chapeu">IA no plantão · <time datetime="2026-10-14">14/10</time></p><h1 class="pagina-titulo">Projeto no Senado: usar IA não tira responsabilidade do profissional</h1><p class="gancho">Texto sobre IA na saúde ainda é proposta e esperava voto em comissão</p><div class="quadros"><section class="mudou"><h2>O que mudou</h2><p>O texto alternativo da relatora no PL 931/2026 mantém a supervisão humana no uso de IA na assistência.</p></section><section class="pe"><h2>Em que pé está</h2><p>Em 25/11, o Senado ainda dava a proposta como pronta para voto na CAS; não é lei.</p></section><section class="passo"><h2>Próximo passo</h2><p>Análise na CAS; depois, o despacho prevê a Comissão de Ciência e Tecnologia, em decisão terminativa.</p></section></div><p>O PL 931/2026, que cria diretrizes para inteligência artificial na saúde, aguarda análise na Comissão de Assuntos Sociais (CAS) do Senado. O texto alternativo da relatora, senadora Damares Alves, diz que usar IA na assistência não afasta a responsabilidade dos profissionais nem substitui a supervisão humana, e prevê informação clara ao usuário sobre o uso da tecnologia no atendimento.</p><p>O projeto é de autoria da senadora Dra. Eudócia. O substitutivo também prevê regulação e fiscalização coordenadas entre os órgãos de saúde, vigilância sanitária e proteção de dados. Ainda não é lei: depois da CAS, o despacho prevê análise na Comissão de Ciência e Tecnologia, em decisão terminativa. A regulação geral de IA está em outro projeto, o PL 2.338/2023, enviado à Câmara.</p><p>O registro mais recente que usamos é de 25 de novembro, quando o Senado ainda dava a proposta como pronta para voto na CAS.</p><p class="fonte">Fonte: <a href="https://www12.senado.leg.br/noticias/materias/2026/10/14/projeto-na-cas-cria-diretrizes-para-uso-da-inteligencia-artificial-na-saude" rel="noopener" target="_blank"><u>Agência Senado</u></a>, 14/10/2026. Também consultado: <a href="https://www25.senado.leg.br/web/atividade/materias/-/materia/172900" rel="noopener" target="_blank"><u>Senado, ficha do PL 931/2026</u></a>, <a href="https://www12.senado.leg.br/noticias/audios/2026/11/senado-analisa-regras-para-uso-da-inteligencia-artificial-na-saude" rel="noopener" target="_blank"><u>Rádio Senado (situação em 25/11)</u></a>.<br>Texto feito com ajuda de inteligência artificial.</p></article><aside><section><h2 class="titulo-secao">Mais em IA no plantão</h2><article class="item"><p class="chapeu">IA no plantão · <time datetime="2026-11-25">25/11</time></p><h3><a href="noticia-saude-impulsogov-ia-comunicacao-sus-dados.html">Saúde fecha parceria de IA para falar com usuários do SUS</a></h3></article><article class="item"><p class="chapeu">IA no plantão · <time datetime="2026-11-03">03/11</time></p><h3><a href="noticia-anpd-sandbox-ia-apoio-decisao-clinica-relatorios.html">Teste da ANPD: IA na saúde ganha aviso sobre limites clínicos</a></h3></article><article class="item"><p class="chapeu">IA no plantão · <time datetime="2026-10-28">28/10</time></p><h3><a href="noticia-cfm-oab-modulo-ia-fiscalizacao-publicidade-medica.html">IA do CFM vasculha redes atrás de publicidade médica irregular</a></h3></article></section></aside></div>
+</main>
+<footer class="lado">
+<strong>Boletim Plantão</strong>
+<p>O que muda no seu plantão. Notícia, não conduta clínica.</p>
+<p>Toda matéria traz o link da fonte original. Os textos são feitos com ajuda de inteligência artificial.</p>
+<p>Correção, retirada de matéria ou dúvida: <span class="email">boletimplantao@gmail.com</span>. Usamos o seu e-mail só para responder.</p>
+<nav aria-label="Rodapé"><a href="proposito.html">Nosso propósito</a><a href="pauta.html">Sugerir uma pauta</a><a href="ultimas.html">Todas as notícias</a></nav>
+</footer>
+<script>
+document.getElementById('busca').addEventListener('submit',function(ev){ev.preventDefault();var q=document.getElementById('q').value.trim();try{sessionStorage.setItem('bp-q',q)}catch(x){}location.href='busca.html?q='+encodeURIComponent(q)});
+</script>
+</body>
+</html>
