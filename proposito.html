@@ -204,6 +204,27 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-
 .relogio .conta b{color:var(--texto);font-size:clamp(2.4rem,3.4vw,4rem);font-weight:700}
 .relogio p{color:var(--suave)}
 .relogio .visual{padding:.8rem 0 0;border-top:1px solid var(--borda)}
+
+/* capa enxuta, um bloco por profissão */
+:root{--area-todos:#0B2545;--area-medicina:#0B7F62;--area-enfermagem:#1E4FC2;--area-farmacia:#8A5A07}
+.a-todos{--area:var(--area-todos)} .a-medicina{--area:var(--area-medicina)} .a-enfermagem{--area:var(--area-enfermagem)} .a-farmacia{--area:var(--area-farmacia)}
+html{scroll-behavior:smooth}
+.atalhos{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.atalhos span{color:var(--suave);font-size:.85rem}
+.atalhos a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.1rem;border:1px solid var(--borda);border-radius:2rem;font-weight:600;font-size:.85rem}
+.atalhos a::before,.area h2::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--area);flex:none}
+.manchete{padding-block:.8rem}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2.2rem}
+.area{display:flex;flex-direction:column;gap:1rem;border-top:2px solid var(--area);padding-top:1.2rem;min-width:0;scroll-margin-top:1rem}
+.area h2{display:flex;align-items:center;gap:.6rem;font-size:1.15rem;font-weight:700}
+.area .tudo{margin-top:auto;color:var(--area)}
+.redes{background:var(--tom-menta);border-radius:20px;margin:0 var(--lado-d) 0 var(--lado);padding:clamp(1.4rem,3vw,2.8rem);display:flex;flex-direction:column;gap:1.4rem}
+.redes>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:2rem}
+.redes>div>div{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.redes .linha+.linha{border-color:var(--linha-menta)}
+.rotulo{font-size:max(13px,.76rem);font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--verde-texto)}
+@media (min-width:1200px){.areas{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.area .quem{display:none}
 </style>
 </head>
 <body>
@@ -225,15 +246,15 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-
 <a class="insta" href="https://www.instagram.com/boletimplantao/">Instagram</a>
 
 </div>
-<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regulacao-e-direitos.html">Regulação e direitos</a><a href="secao-anestesiologia.html">Anestesiologia</a><a href="secao-carreira-e-dinheiro.html">Carreira e dinheiro</a><a href="secao-mercado-de-plantoes.html">Mercado de plantões</a><a href="secao-rotina-do-plantonista.html">Rotina do plantonista</a><a href="secao-ia-no-plantao.html">IA no plantão</a><a class="fim" href="proposito.html" aria-current="page">Nosso propósito</a></nav>
+<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regras-e-direitos.html">Regras e direitos</a><a href="secao-dinheiro-e-carreira.html">Dinheiro e carreira</a><a href="secao-vagas-e-plantoes.html">Vagas e plantões</a><a href="secao-rotina.html">Rotina</a><a href="secao-ia-no-plantao.html">IA no plantão</a><a class="fim" href="proposito.html" aria-current="page">Nosso propósito</a></nav>
 </header>
 <svg class="pulso" viewBox="0 0 1200 34" preserveAspectRatio="none" fill="none" aria-hidden="true"><polyline points="0,22 860,22 876,28 894,4 914,32 928,17 940,22 1200,22" stroke="#14D9A5" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
 <main>
-<div class="materia lado"><article><h1 class="pagina-titulo">Nosso propósito</h1><p class="gancho">Quem vive de plantão tem pouco tempo para procurar o que mudou. A gente junta e resume.</p><p>Falamos com plantonistas de pronto-socorro, UTI, anestesia e clínica: regulação e direitos, carreira e dinheiro, mercado, rotina e uso de inteligência artificial.</p><p>Toda matéria traz o link da fonte original. Os textos são feitos com ajuda de inteligência artificial. Não publicamos conduta clínica.</p></article></div>
+<div class="materia lado"><article><h1 class="pagina-titulo">Nosso propósito</h1><p class="gancho">Quem vive de plantão tem pouco tempo para procurar o que mudou. A gente junta e resume.</p><p>Falamos com quem faz plantão em hospital: medicina, enfermagem e técnicos, farmácia e as demais profissões. Regras e direitos, dinheiro e carreira, vagas, rotina e uso de inteligência artificial.</p><p>Toda matéria traz o link da fonte original. Os textos são feitos com ajuda de inteligência artificial. Não publicamos conduta clínica.</p></article></div>
 </main>
 <footer class="lado">
 <strong>Boletim Plantão</strong>
-<p>O que muda no seu plantão. Notícia, não conduta clínica.</p>
+<p>Para quem faz plantão em hospital. Notícia, não conduta clínica.</p>
 <p>Toda matéria traz o link da fonte original. Os textos são feitos com ajuda de inteligência artificial.</p>
 <p>Correção, retirada de matéria ou dúvida: <span class="email">boletimplantao@gmail.com</span>. Usamos o seu e-mail só para responder.</p>
 <nav aria-label="Rodapé"><a href="proposito.html">Nosso propósito</a><a href="pauta.html">Sugerir uma pauta</a><a href="ultimas.html">Todas as notícias</a></nav>

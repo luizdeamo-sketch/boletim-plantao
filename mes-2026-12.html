@@ -204,6 +204,27 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-
 .relogio .conta b{color:var(--texto);font-size:clamp(2.4rem,3.4vw,4rem);font-weight:700}
 .relogio p{color:var(--suave)}
 .relogio .visual{padding:.8rem 0 0;border-top:1px solid var(--borda)}
+
+/* capa enxuta, um bloco por profissão */
+:root{--area-todos:#0B2545;--area-medicina:#0B7F62;--area-enfermagem:#1E4FC2;--area-farmacia:#8A5A07}
+.a-todos{--area:var(--area-todos)} .a-medicina{--area:var(--area-medicina)} .a-enfermagem{--area:var(--area-enfermagem)} .a-farmacia{--area:var(--area-farmacia)}
+html{scroll-behavior:smooth}
+.atalhos{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.atalhos span{color:var(--suave);font-size:.85rem}
+.atalhos a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.1rem;border:1px solid var(--borda);border-radius:2rem;font-weight:600;font-size:.85rem}
+.atalhos a::before,.area h2::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--area);flex:none}
+.manchete{padding-block:.8rem}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2.2rem}
+.area{display:flex;flex-direction:column;gap:1rem;border-top:2px solid var(--area);padding-top:1.2rem;min-width:0;scroll-margin-top:1rem}
+.area h2{display:flex;align-items:center;gap:.6rem;font-size:1.15rem;font-weight:700}
+.area .tudo{margin-top:auto;color:var(--area)}
+.redes{background:var(--tom-menta);border-radius:20px;margin:0 var(--lado-d) 0 var(--lado);padding:clamp(1.4rem,3vw,2.8rem);display:flex;flex-direction:column;gap:1.4rem}
+.redes>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:2rem}
+.redes>div>div{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.redes .linha+.linha{border-color:var(--linha-menta)}
+.rotulo{font-size:max(13px,.76rem);font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--verde-texto)}
+@media (min-width:1200px){.areas{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.area .quem{display:none}
 </style>
 </head>
 <body>
@@ -225,15 +246,15 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-
 <a class="insta" href="https://www.instagram.com/boletimplantao/">Instagram</a>
 
 </div>
-<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regulacao-e-direitos.html">Regulação e direitos</a><a href="secao-anestesiologia.html">Anestesiologia</a><a href="secao-carreira-e-dinheiro.html">Carreira e dinheiro</a><a href="secao-mercado-de-plantoes.html">Mercado de plantões</a><a href="secao-rotina-do-plantonista.html">Rotina do plantonista</a><a href="secao-ia-no-plantao.html">IA no plantão</a><a class="fim" href="proposito.html">Nosso propósito</a></nav>
+<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regras-e-direitos.html">Regras e direitos</a><a href="secao-dinheiro-e-carreira.html">Dinheiro e carreira</a><a href="secao-vagas-e-plantoes.html">Vagas e plantões</a><a href="secao-rotina.html">Rotina</a><a href="secao-ia-no-plantao.html">IA no plantão</a><a class="fim" href="proposito.html">Nosso propósito</a></nav>
 </header>
 <svg class="pulso" viewBox="0 0 1200 34" preserveAspectRatio="none" fill="none" aria-hidden="true"><polyline points="0,22 860,22 876,28 894,4 914,32 928,17 940,22 1200,22" stroke="#14D9A5" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
 <main>
-<h1 class="pagina-titulo lado">Dezembro de 2026</h1><div class="lista lado"><article class="item"><p class="chapeu">Regulação e direitos · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-trf1-pos-graduacao-nao-especialista.html">Pós sem RQE: TRF1 mantém o aviso &quot;não especialista&quot;</a></h3><p>7ª Turma rejeitou recurso de associação contra a regra de publicidade do CFM</p></article><article class="item"><p class="chapeu">Carreira e dinheiro · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-lucro-presumido-saude-consulta-fora-do-percentual-reduzido.html">Lucro presumido: consulta médica fica fora da base menor</a></h3><p>Receita repete requisitos para usar base de 8% no IRPJ e 12% na CSLL</p></article><article class="item"><p class="chapeu">Mercado de plantões · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-rj-upas-estaduais-liminar-greve-medicos-pj.html">Rio: corte no plantão de UPA segue sem acordo</a></h3><p>Liminar barra substituição de médicos; nova rodada é no dia 7</p></article><article class="item"><p class="chapeu">Rotina do plantonista · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-mg-almg-1o-turno-escalas-plantao-fhemig-ipsemg.html">MG: regra de plantão da Fhemig, Ipsemg e Unimontes passa em 1º turno</a></h3><p>Texto prevê ao menos três horas de descanso no plantão noturno de 12h</p></article></div><nav class="meses lado" aria-label="Notícias por mês"><h2>Notícias por mês</h2><a href="mes-2026-12.html" aria-current="page">Dezembro de 2026<span>4</span></a><a href="mes-2026-11.html">Novembro de 2026<span>17</span></a><a href="mes-2026-10.html">Outubro de 2026<span>6</span></a></nav>
+<h1 class="pagina-titulo lado">Dezembro de 2026</h1><div class="lista lado"><article class="item"><p class="chapeu">Regras e direitos<span class="quem"> · Medicina</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-trf1-pos-graduacao-nao-especialista.html">Pós sem RQE: TRF1 mantém o aviso &quot;não especialista&quot;</a></h3><p>7ª Turma rejeitou recurso de associação contra a regra de publicidade do CFM</p></article><article class="item"><p class="chapeu">Dinheiro e carreira<span class="quem"> · Medicina</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-lucro-presumido-saude-consulta-fora-do-percentual-reduzido.html">Lucro presumido: consulta médica fica fora da base menor</a></h3><p>Receita repete requisitos para usar base de 8% no IRPJ e 12% na CSLL</p></article><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Medicina</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-rj-upas-estaduais-liminar-greve-medicos-pj.html">Rio: corte no plantão de UPA segue sem acordo</a></h3><p>Liminar barra substituição de médicos; nova rodada é no dia 7</p></article><article class="item"><p class="chapeu">Rotina<span class="quem"> · Para todos</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-mg-almg-1o-turno-escalas-plantao-fhemig-ipsemg.html">MG: regra de plantão da Fhemig, Ipsemg e Unimontes passa em 1º turno</a></h3><p>Texto prevê ao menos três horas de descanso no plantão noturno de 12h</p></article><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Farmácia</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-bocaiuva-hospital-gil-alves-farmaceutico-hospitalar.html">Hospital em MG abre 6 vagas para farmacêutico</a></h3><p>Concurso em Bocaiúva recebe inscrições até 28/12 e admite escala 12x36</p></article></div><nav class="meses lado" aria-label="Notícias por mês"><h2>Notícias por mês</h2><a href="mes-2026-12.html" aria-current="page">Dezembro de 2026<span>5</span></a><a href="mes-2026-11.html">Novembro de 2026<span>23</span></a><a href="mes-2026-10.html">Outubro de 2026<span>9</span></a></nav>
 </main>
 <footer class="lado">
 <strong>Boletim Plantão</strong>
-<p>O que muda no seu plantão. Notícia, não conduta clínica.</p>
+<p>Para quem faz plantão em hospital. Notícia, não conduta clínica.</p>
 <p>Toda matéria traz o link da fonte original. Os textos são feitos com ajuda de inteligência artificial.</p>
 <p>Correção, retirada de matéria ou dúvida: <span class="email">boletimplantao@gmail.com</span>. Usamos o seu e-mail só para responder.</p>
 <nav aria-label="Rodapé"><a href="proposito.html">Nosso propósito</a><a href="pauta.html">Sugerir uma pauta</a><a href="ultimas.html">Todas as notícias</a></nav>

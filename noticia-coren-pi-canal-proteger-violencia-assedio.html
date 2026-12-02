@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="robots" content="noindex">
-<title>Mercado de plantões · Boletim Plantão</title>
+<title>Assédio ou violência? Coren-PI tem canal · Boletim Plantão</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;600;700&display=swap">
 <style>/* Versão clara, a única (Luiz, 02/12): fundo branco, tons suaves, marinho no texto e no logo, menta e coral só como detalhe. Sem largura máxima. */
 :root{
@@ -204,6 +204,27 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-
 .relogio .conta b{color:var(--texto);font-size:clamp(2.4rem,3.4vw,4rem);font-weight:700}
 .relogio p{color:var(--suave)}
 .relogio .visual{padding:.8rem 0 0;border-top:1px solid var(--borda)}
+
+/* capa enxuta, um bloco por profissão */
+:root{--area-todos:#0B2545;--area-medicina:#0B7F62;--area-enfermagem:#1E4FC2;--area-farmacia:#8A5A07}
+.a-todos{--area:var(--area-todos)} .a-medicina{--area:var(--area-medicina)} .a-enfermagem{--area:var(--area-enfermagem)} .a-farmacia{--area:var(--area-farmacia)}
+html{scroll-behavior:smooth}
+.atalhos{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.atalhos span{color:var(--suave);font-size:.85rem}
+.atalhos a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.1rem;border:1px solid var(--borda);border-radius:2rem;font-weight:600;font-size:.85rem}
+.atalhos a::before,.area h2::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--area);flex:none}
+.manchete{padding-block:.8rem}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2.2rem}
+.area{display:flex;flex-direction:column;gap:1rem;border-top:2px solid var(--area);padding-top:1.2rem;min-width:0;scroll-margin-top:1rem}
+.area h2{display:flex;align-items:center;gap:.6rem;font-size:1.15rem;font-weight:700}
+.area .tudo{margin-top:auto;color:var(--area)}
+.redes{background:var(--tom-menta);border-radius:20px;margin:0 var(--lado-d) 0 var(--lado);padding:clamp(1.4rem,3vw,2.8rem);display:flex;flex-direction:column;gap:1.4rem}
+.redes>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:2rem}
+.redes>div>div{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.redes .linha+.linha{border-color:var(--linha-menta)}
+.rotulo{font-size:max(13px,.76rem);font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--verde-texto)}
+@media (min-width:1200px){.areas{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.area .quem{display:none}
 </style>
 </head>
 <body>
@@ -225,15 +246,15 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-
 <a class="insta" href="https://www.instagram.com/boletimplantao/">Instagram</a>
 
 </div>
-<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regulacao-e-direitos.html">Regulação e direitos</a><a href="secao-anestesiologia.html">Anestesiologia</a><a href="secao-carreira-e-dinheiro.html">Carreira e dinheiro</a><a href="secao-mercado-de-plantoes.html" aria-current="page">Mercado de plantões</a><a href="secao-rotina-do-plantonista.html">Rotina do plantonista</a><a href="secao-ia-no-plantao.html">IA no plantão</a><a class="fim" href="proposito.html">Nosso propósito</a></nav>
+<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regras-e-direitos.html">Regras e direitos</a><a href="secao-dinheiro-e-carreira.html">Dinheiro e carreira</a><a href="secao-vagas-e-plantoes.html">Vagas e plantões</a><a href="secao-rotina.html" aria-current="page">Rotina</a><a href="secao-ia-no-plantao.html">IA no plantão</a><a class="fim" href="proposito.html">Nosso propósito</a></nav>
 </header>
 <svg class="pulso" viewBox="0 0 1200 34" preserveAspectRatio="none" fill="none" aria-hidden="true"><polyline points="0,22 860,22 876,28 894,4 914,32 928,17 940,22 1200,22" stroke="#14D9A5" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
 <main>
-<h1 class="pagina-titulo lado">Mercado de plantões</h1><div class="lista lado"><article class="item"><figure class="visual v-tab" style="margin:0"><div><span>Valor anterior (segundo o sindicato)</span><strong>R$ 1.100</strong></div><div><span>Valor novo (segundo o sindicato)</span><strong>R$ 900</strong></div><div><span>Multa diária por médico atingido</span><strong>R$ 50 mil</strong></div><div><span>Próxima reunião</span><strong>7/12, 11h</strong></div><figcaption>Plantão de 12 horas nas UPAs da Fundação Saúde (RJ) e liminar</figcaption></figure><p class="chapeu">Mercado de plantões · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-rj-upas-estaduais-liminar-greve-medicos-pj.html">Rio: corte no plantão de UPA segue sem acordo</a></h3><p>Liminar barra substituição de médicos; nova rodada é no dia 7</p></article><article class="item"><p class="chapeu">Mercado de plantões · <time datetime="2026-11-23">23/11</time></p><h3><a href="noticia-praia-grande-concurso-plantonista-pronto-socorro.html">Praia Grande (SP): concurso tem uma vaga de plantonista de pronto-socorro</a></h3><p>Inscrições vão até 21 de dezembro; prova está prevista para fevereiro</p></article><article class="item"><p class="chapeu">Mercado de plantões · <time datetime="2026-11-17">17/11</time></p><h3><a href="noticia-votorantim-medicos-pj-atraso-plantoes-sindicato.html">Votorantim (SP): sindicato cobra atraso a médicos PJ; parte foi paga</a></h3><p>Médicos relatavam mais de três meses sem receber por plantões</p></article></div><nav class="meses lado" aria-label="Notícias por mês"><h2>Notícias por mês</h2><a href="mes-2026-12.html">Dezembro de 2026<span>4</span></a><a href="mes-2026-11.html">Novembro de 2026<span>17</span></a><a href="mes-2026-10.html">Outubro de 2026<span>6</span></a></nav>
+<div class="materia com-lado lado"><article><p class="chapeu">Rotina<span class="quem"> · Enfermagem</span> · <time datetime="2026-11-05">05/11</time></p><h1 class="pagina-titulo">Assédio ou violência? Coren-PI tem canal</h1><p class="gancho">Canal Proteger acolhe e orienta a enfermagem do Piauí, até em relato anônimo</p><div class="quadros"><section class="mudou"><h2>O que mudou</h2><p>O Coren-PI passou a oferecer um canal de acolhimento e orientação.</p></section><section class="pe"><h2>Em que pé está</h2><p>Canal disponível, conforme notícia de 5 de novembro de 2026.</p></section><section class="passo"><h2>Próximo passo</h2><p>Acessar coren-pi.org.br/canal-proteger-escuta-e-protecao/.</p></section></div><p>O Conselho Regional de Enfermagem do Piauí disponibiliza o Canal Proteger para enfermeiros, técnicos e auxiliares que vivenciam ou identificam assédio, discriminação, violência e outras situações que afetam a dignidade no trabalho.</p><p>O registro é feito por formulário eletrônico no site do conselho, com acesso também por QR Code. A página do canal informa que o relato pode ser identificado ou anônimo e é tratado com sigilo. A comissão do Coren-PI voltada ao enfrentamento do assédio e da discriminação analisa a demanda, orienta e, quando necessário, encaminha aos órgãos ou setores competentes.</p><p>Segundo o conselho, o canal não substitui os órgãos que investigam e apuram denúncias, nem oferece atendimento psicológico ou jurídico individualizado.</p><p class="fonte">Fonte: <a href="https://coren-pi.org.br/2026/11/05/canal-proteger-coren-pi-oferece-mais-um-canal-de-acolhimento-e-orientacao-a-profissionais-de-enfermagem-em-situacoes-de-assedio-discriminacao-e-violencia/" rel="noopener" target="_blank"><u>Coren-PI</u></a>, 05/11/2026.<br>Texto feito com ajuda de inteligência artificial.</p></article><aside><section><h2 class="titulo-secao">Mais em Rotina</h2><article class="item"><p class="chapeu">Rotina<span class="quem"> · Para todos</span> · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-mg-almg-1o-turno-escalas-plantao-fhemig-ipsemg.html">MG: regra de plantão da Fhemig, Ipsemg e Unimontes passa em 1º turno</a></h3></article><article class="item"><p class="chapeu">Rotina<span class="quem"> · Medicina</span> · <time datetime="2026-11-25">25/11</time></p><h3><a href="noticia-triunfo-pe-medica-agredida-barra-de-ferro-plantao.html">Triunfo (PE): médica é agredida com barra de ferro durante plantão</a></h3></article><article class="item"><p class="chapeu">Rotina<span class="quem"> · Medicina</span> · <time datetime="2026-11-13">13/11</time></p><h3><a href="noticia-barreiros-prefeito-se-retrata-medicos-de-plantao.html">Barreiros (PE): prefeito pede desculpas a plantonistas</a></h3></article></section></aside></div>
 </main>
 <footer class="lado">
 <strong>Boletim Plantão</strong>
-<p>O que muda no seu plantão. Notícia, não conduta clínica.</p>
+<p>Para quem faz plantão em hospital. Notícia, não conduta clínica.</p>
 <p>Toda matéria traz o link da fonte original. Os textos são feitos com ajuda de inteligência artificial.</p>
 <p>Correção, retirada de matéria ou dúvida: <span class="email">boletimplantao@gmail.com</span>. Usamos o seu e-mail só para responder.</p>
 <nav aria-label="Rodapé"><a href="proposito.html">Nosso propósito</a><a href="pauta.html">Sugerir uma pauta</a><a href="ultimas.html">Todas as notícias</a></nav>

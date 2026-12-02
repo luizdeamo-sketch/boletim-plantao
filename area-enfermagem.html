@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="robots" content="noindex">
-<title>Carreira e dinheiro · Boletim Plantão</title>
+<title>Enfermagem e técnicos · Boletim Plantão</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;600;700&display=swap">
 <style>/* Versão clara, a única (Luiz, 02/12): fundo branco, tons suaves, marinho no texto e no logo, menta e coral só como detalhe. Sem largura máxima. */
 :root{
@@ -204,6 +204,27 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-
 .relogio .conta b{color:var(--texto);font-size:clamp(2.4rem,3.4vw,4rem);font-weight:700}
 .relogio p{color:var(--suave)}
 .relogio .visual{padding:.8rem 0 0;border-top:1px solid var(--borda)}
+
+/* capa enxuta, um bloco por profissão */
+:root{--area-todos:#0B2545;--area-medicina:#0B7F62;--area-enfermagem:#1E4FC2;--area-farmacia:#8A5A07}
+.a-todos{--area:var(--area-todos)} .a-medicina{--area:var(--area-medicina)} .a-enfermagem{--area:var(--area-enfermagem)} .a-farmacia{--area:var(--area-farmacia)}
+html{scroll-behavior:smooth}
+.atalhos{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.atalhos span{color:var(--suave);font-size:.85rem}
+.atalhos a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.1rem;border:1px solid var(--borda);border-radius:2rem;font-weight:600;font-size:.85rem}
+.atalhos a::before,.area h2::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--area);flex:none}
+.manchete{padding-block:.8rem}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2.2rem}
+.area{display:flex;flex-direction:column;gap:1rem;border-top:2px solid var(--area);padding-top:1.2rem;min-width:0;scroll-margin-top:1rem}
+.area h2{display:flex;align-items:center;gap:.6rem;font-size:1.15rem;font-weight:700}
+.area .tudo{margin-top:auto;color:var(--area)}
+.redes{background:var(--tom-menta);border-radius:20px;margin:0 var(--lado-d) 0 var(--lado);padding:clamp(1.4rem,3vw,2.8rem);display:flex;flex-direction:column;gap:1.4rem}
+.redes>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:2rem}
+.redes>div>div{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.redes .linha+.linha{border-color:var(--linha-menta)}
+.rotulo{font-size:max(13px,.76rem);font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--verde-texto)}
+@media (min-width:1200px){.areas{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.area .quem{display:none}
 </style>
 </head>
 <body>
@@ -225,15 +246,15 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--texto);font-
 <a class="insta" href="https://www.instagram.com/boletimplantao/">Instagram</a>
 
 </div>
-<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regulacao-e-direitos.html">Regulação e direitos</a><a href="secao-anestesiologia.html">Anestesiologia</a><a href="secao-carreira-e-dinheiro.html" aria-current="page">Carreira e dinheiro</a><a href="secao-mercado-de-plantoes.html">Mercado de plantões</a><a href="secao-rotina-do-plantonista.html">Rotina do plantonista</a><a href="secao-ia-no-plantao.html">IA no plantão</a><a class="fim" href="proposito.html">Nosso propósito</a></nav>
+<nav class="menu lado" aria-label="Seções"><a href="ultimas.html">Últimas</a><a href="secao-regras-e-direitos.html">Regras e direitos</a><a href="secao-dinheiro-e-carreira.html">Dinheiro e carreira</a><a href="secao-vagas-e-plantoes.html">Vagas e plantões</a><a href="secao-rotina.html">Rotina</a><a href="secao-ia-no-plantao.html">IA no plantão</a><a class="fim" href="proposito.html">Nosso propósito</a></nav>
 </header>
 <svg class="pulso" viewBox="0 0 1200 34" preserveAspectRatio="none" fill="none" aria-hidden="true"><polyline points="0,22 860,22 876,28 894,4 914,32 928,17 940,22 1200,22" stroke="#14D9A5" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
 <main>
-<h1 class="pagina-titulo lado">Carreira e dinheiro</h1><div class="lista lado"><article class="item"><figure class="visual v-tab" style="margin:0"><div><span>IRPJ</span><strong>8%</strong></div><div><span>CSLL</span><strong>12%</strong></div><figcaption>Base presumida para quem cumpre os requisitos</figcaption></figure><p class="chapeu">Carreira e dinheiro · <time datetime="2026-12-01">01/12</time></p><h3><a href="noticia-lucro-presumido-saude-consulta-fora-do-percentual-reduzido.html">Lucro presumido: consulta médica fica fora da base menor</a></h3><p>Receita repete requisitos para usar base de 8% no IRPJ e 12% na CSLL</p></article><article class="item"><p class="chapeu">Carreira e dinheiro · <time datetime="2026-11-30">30/11</time></p><h3><a href="noticia-cnpj-pessoa-fisica-atividade-economica-liberado.html">CNPJ para pessoa física: cadastro começa a funcionar</a></h3><p>Autônomos alcançados por CBS e IBS terão inscrição obrigatória em 2027</p></article><article class="item"><figure class="visual v-tab" style="margin:0"><div><span>Tributação mínima: renda anual</span><strong>acima de R$ 600 mil</strong></div><div><span>Alíquota de 10%</span><strong>base a partir de R$ 1,2 milhão</strong></div><div><span>Prazo para sugestões</span><strong>9 de dezembro de 2026</strong></div><figcaption>Números da consulta</figcaption></figure><p class="chapeu">Carreira e dinheiro · <time datetime="2026-11-27">27/11</time></p><h3><a href="noticia-consulta-publica-irpf-minimo-dividendos.html">Imposto mínimo e dividendos: Receita abre consulta</a></h3><p>Minuta de norma recebe sugestões só até 9 de dezembro</p></article><article class="item"><p class="chapeu">Carreira e dinheiro · <time datetime="2026-11-24">24/11</time></p><h3><a href="noticia-simples-regime-de-caixa-apuracao-dezembro-2026.html">Simples no regime de caixa: dezembro pode pesar</a></h3><p>Valores de 2026 ainda não recebidos entram na apuração de dezembro</p></article><article class="item"><figure class="visual v-num" style="margin:0"><strong>20/12</strong><figcaption>último dia informado para cancelar a opção (cai num domingo)</figcaption></figure><p class="chapeu">Carreira e dinheiro · <time datetime="2026-11-18">18/11</time></p><h3><a href="noticia-cancelar-opcao-ibs-cbs-regime-regular-ate-20-dezembro.html">Optou por IBS e CBS fora do Simples? Dá para cancelar</a></h3><p>Janela vai até 20 de dezembro, que cai num domingo</p></article><article class="item"><p class="chapeu">Carreira e dinheiro · <time datetime="2026-11-01">01/11</time></p><h3><a href="noticia-nfse-nacional-obrigatoria-simples-novembro.html">PJ no Simples: nota de serviço mudou de endereço</a></h3><p>Desde 1º de novembro, prestadoras do Simples emitem NFS-e pelo sistema nacional</p></article></div><nav class="meses lado" aria-label="Notícias por mês"><h2>Notícias por mês</h2><a href="mes-2026-12.html">Dezembro de 2026<span>4</span></a><a href="mes-2026-11.html">Novembro de 2026<span>17</span></a><a href="mes-2026-10.html">Outubro de 2026<span>6</span></a></nav>
+<h1 class="pagina-titulo lado">Enfermagem e técnicos</h1><div class="lista lado"><article class="item"><p class="chapeu">Dinheiro e carreira<span class="quem"> · Enfermagem</span> · <time datetime="2026-11-28">28/11</time></p><h3><a href="noticia-piso-enfermagem-portaria-corte-repasse-revogada.html">Piso: corte de 30% no repasse federal é revogado</a></h3><p>Redução da verba da União começaria já na competência de novembro</p></article><article class="item"><p class="chapeu">Regras e direitos<span class="quem"> · Enfermagem</span> · <time datetime="2026-11-17">17/11</time></p><h3><a href="noticia-justica-mantem-resolucao-cofen-801-prescricao.html">Prescrição por enfermeiros: norma segue valendo</a></h3><p>Justiça Federal no DF negou pedido urgente do CFM; processo continua</p></article><article class="item"><p class="chapeu">Vagas e plantões<span class="quem"> · Enfermagem</span> · <time datetime="2026-11-09">09/11</time></p><h3><a href="noticia-ghc-concurso-03-2026-enfermagem-porto-alegre.html">GHC: inscrição para a enfermagem fecha dia 4</a></h3><p>Prazo acaba às 17h; concurso em Porto Alegre é para cadastro de reserva</p></article><article class="item"><p class="chapeu">Rotina<span class="quem"> · Enfermagem</span> · <time datetime="2026-11-05">05/11</time></p><h3><a href="noticia-coren-pi-canal-proteger-violencia-assedio.html">Assédio ou violência? Coren-PI tem canal</a></h3><p>Canal Proteger acolhe e orienta a enfermagem do Piauí, até em relato anônimo</p></article><article class="item"><p class="chapeu">Dinheiro e carreira<span class="quem"> · Enfermagem</span> · <time datetime="2026-10-27">27/10</time></p><h3><a href="noticia-stf-piso-enfermagem-novo-pedido-de-vista.html">Piso no STF: julgamento para de novo</a></h3><p>Gilmar Mendes pediu vista; votos já dados ainda não são decisão final</p></article></div><nav class="meses lado" aria-label="Notícias por mês"><h2>Notícias por mês</h2><a href="mes-2026-12.html">Dezembro de 2026<span>5</span></a><a href="mes-2026-11.html">Novembro de 2026<span>23</span></a><a href="mes-2026-10.html">Outubro de 2026<span>9</span></a></nav>
 </main>
 <footer class="lado">
 <strong>Boletim Plantão</strong>
-<p>O que muda no seu plantão. Notícia, não conduta clínica.</p>
+<p>Para quem faz plantão em hospital. Notícia, não conduta clínica.</p>
 <p>Toda matéria traz o link da fonte original. Os textos são feitos com ajuda de inteligência artificial.</p>
 <p>Correção, retirada de matéria ou dúvida: <span class="email">boletimplantao@gmail.com</span>. Usamos o seu e-mail só para responder.</p>
 <nav aria-label="Rodapé"><a href="proposito.html">Nosso propósito</a><a href="pauta.html">Sugerir uma pauta</a><a href="ultimas.html">Todas as notícias</a></nav>
